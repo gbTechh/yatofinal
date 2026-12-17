@@ -15,6 +15,7 @@ if (have_posts()):
     ?>
     <main class=" pb-20 hd:pb-32 relative">
       <section class="pt-0">
+        <h2 class="text-2xl hd:text-3xl font-bold text-gray-900 text-center py-10">Distribuidores de</h2>
         <?php get_template_part('template-parts/marcas-slider'); ?>
       </section>
       <!--MOSTRAR VIDEO -->
@@ -60,7 +61,7 @@ if (have_posts()):
       <?php get_template_part('template-parts/front-page/blog'); ?>
 
       <!--MARCAS GALERIA-->
-      <?php get_template_part('template-parts/front-page/marcas-galeria'); ?>
+      <!-- <?php get_template_part('template-parts/front-page/marcas-galeria'); ?> -->
       <!--END MARCAS GALERIA-->
       <!--CONTACT-->
       <?php get_template_part('template-parts/contact-form'); ?>
